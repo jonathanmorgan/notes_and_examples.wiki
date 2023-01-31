@@ -1,4 +1,4 @@
-- PostgreSQL Notes
+- [[PostgreSQL Notes]]
 
     - PostgreSQL - databases
     - PostgreSQL - schemas
