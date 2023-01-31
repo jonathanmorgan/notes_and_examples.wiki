@@ -9,5 +9,5 @@
     - PostgreSQL - Installing
     - PostgreSQL - Upgrading
 
-- [[PostgreSQL - partitioning example|PostgreSQL  partitioning example]]
+- [[PostgreSQL - partitioning example|PostgreSQL partitioning example]]
 - PostgreSQL - troubleshooting
