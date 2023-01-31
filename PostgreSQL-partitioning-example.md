@@ -1,6 +1,4 @@
-# PostgreSQL partitioning example
-
-Example SQL:
+# Example SQL:
 
     -- Table test.wage_data with paritions for year and quarter
     -- Master table no data
@@ -910,7 +908,7 @@ Example SQL:
     --28.43% increase in query execution time
     --same results
 
-## Python code to create all those commands
+# Python code to create all those commands
 
 Example Python Code:
 
