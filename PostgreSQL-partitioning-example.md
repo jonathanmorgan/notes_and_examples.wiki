@@ -1,4 +1,4 @@
-# Example SQL:
+# Example SQL
 
     -- Table test.wage_data with paritions for year and quarter
     -- Master table no data
